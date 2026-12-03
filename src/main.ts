@@ -1,4 +1,7 @@
 import './styles.css';
+import { initAnalytics } from './analytics';
+
+initAnalytics();
 
 const header = document.querySelector<HTMLElement>('#site-header');
 const menuButton = document.querySelector<HTMLButtonElement>('.menu-toggle');
