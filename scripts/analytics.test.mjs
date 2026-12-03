@@ -63,7 +63,7 @@ test('accepting loads one correct tag, denies advertising and preserves the choi
   assert.equal(commands[0][2].ad_personalization, 'denied');
   assert.equal(commands[1][2].analytics_storage, 'granted');
   assert.equal(commands[3][2].allow_google_signals, false);
-  assert.equal(commands[3][2].cookie_expires, 180 * 24 * 60 * 60);
+  assert.equal(commands[3][2].cookie_expires, 2 * 365 * 24 * 60 * 60);
   assert.equal(setup(JSON.stringify(page.choice())).scripts.length, 1);
 });
 

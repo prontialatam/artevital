@@ -46,7 +46,7 @@ export function initAnalytics(): void {
     gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
     gtag('consent', 'update', { analytics_storage: 'granted' });
     gtag('js', new Date());
-    gtag('config', measurementId, { allow_google_signals: false, allow_ad_personalization_signals: false, cookie_expires: consentLifetime / 1000, cookie_path: '/' });
+    gtag('config', measurementId, { allow_google_signals: false, allow_ad_personalization_signals: false, cookie_expires: 2 * 365 * 24 * 60 * 60, cookie_path: '/' });
     const script = document.createElement('script');
     script.id = 'artevital-google-analytics';
     script.async = true;
